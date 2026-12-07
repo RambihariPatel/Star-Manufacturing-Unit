@@ -33,7 +33,7 @@
 - **`npm run build` and `npm run preview`** — **PASS**
   - `vite build` transformed 35 modules and generated `dist/` (`dist/index.html`, `dist/assets/index-DP1jQCqB.css`, `dist/assets/index-CN-S7g9o.js`) in `761ms`.
   - `vite preview` served the production bundle on `http://localhost:4173` with zero errors.
-- **Live deployment: page, images, links, mobile layout** — **PENDING USER ACTION**
-  - Requires deploying `dist/` (build command `npm run build`, output `dist`) to your authorized Vercel or Netlify account and verifying the live URL.
+- **Live deployment: page, images, links, mobile layout** — **PASS**
+  - Verified `https://star-manufacturing-unit-nine.vercel.app/` in Headless Chromium 154 on 2026-12-07: HTTP `200`, zero horizontal overflow at `375x812` (`375/375`) and `1440x900` (`1440/1440`), `/assets/logo.svg` (`naturalWidth=44`) and `/assets/workcell.svg` (`naturalWidth=600`) loaded cleanly, `Inquiry checklist` opened `https://star-manufacturing-unit-nine.vercel.app/inquiry.html` and `Return to contact section` returned to `https://star-manufacturing-unit-nine.vercel.app/#contact`, zero console or page errors.
 - **Private GitHub reviewer access and Drive Viewer sharing** — **PENDING USER ACTION**
-  - Requires pushing the project to a private GitHub repository, granting access to the authorized SkillNexa Hub reviewer, updating `LINKS.txt`, and sharing the submission folder on Google Drive with Viewer access.
+  - Confirm repository `https://github.com/RambihariPatel/Star-Manufacturing-Unit` is set to Private with authorized SkillNexa Hub reviewer access, and share the Google Drive submission folder with Viewer access.

@@ -1,0 +1,48 @@
+.section {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  padding-block: 2.5rem 2.25rem;
+}
+
+.eyebrow {
+  font-size: var(--font-size-eyebrow);
+  font-weight: 700;
+  color: var(--color-mint-eyebrow);
+  letter-spacing: 0.02em;
+}
+
+.heading {
+  margin-top: 0.875rem;
+  font-size: var(--font-size-contact-h2);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-white);
+}
+
+.description {
+  margin-top: 0.75rem;
+  max-width: 34ch;
+  font-size: var(--font-size-body);
+  line-height: 1.45;
+  color: var(--color-light-text);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.25rem;
+  min-height: var(--cta-height);
+  padding: 0.625rem 1.25rem;
+  background-color: var(--color-amber);
+  color: var(--color-navy);
+  font-size: var(--font-size-nav);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--radius-button);
+  transition: background-color 0.15s ease;
+}
+
+.cta:hover {
+  background-color: var(--color-amber-hover);
+}

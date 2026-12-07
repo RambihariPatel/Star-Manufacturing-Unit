@@ -1,0 +1,85 @@
+.header {
+  background-color: var(--color-white);
+  padding-block: 1rem 0.75rem;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  text-decoration: none;
+  align-self: flex-start;
+  border-radius: var(--radius-button);
+}
+
+.logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brandTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.brandSubtitle {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  margin-top: 0.125rem;
+}
+
+.navList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  font-size: var(--font-size-nav);
+  font-weight: 700;
+  color: var(--color-navy);
+  text-decoration: none;
+  border-radius: var(--radius-button);
+  transition: color 0.15s ease;
+}
+
+.navLink:hover {
+  color: var(--color-teal);
+}
+
+@media (min-width: 48rem) {
+  .header {
+    padding-block: 1rem;
+  }
+
+  .inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3.25rem;
+  }
+
+  .navList {
+    gap: 1rem 1.75rem;
+    justify-content: flex-end;
+  }
+}

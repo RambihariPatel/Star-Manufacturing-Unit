@@ -1,0 +1,82 @@
+.section {
+  background-color: var(--color-white);
+  padding-block: 2.5rem 2.25rem;
+}
+
+.eyebrow {
+  font-size: var(--font-size-eyebrow);
+  font-weight: 700;
+  color: var(--color-teal);
+  letter-spacing: 0.02em;
+}
+
+.heading {
+  margin-top: 0.75rem;
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-navy);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--card-gap);
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: var(--color-pale);
+  border-radius: var(--radius-card);
+  padding: 1.125rem 1rem;
+}
+
+.cardTitle {
+  font-size: var(--font-size-card-title-mobile);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-navy);
+}
+
+.cardDescription {
+  margin-top: 0.5rem;
+  font-size: var(--font-size-body);
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+
+@media (min-width: 48rem) {
+  .section {
+    padding-block: 2.75rem 2.25rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .card {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+
+  /* Match tablet/desktop stacked card number layout from references */
+  .cardNumber {
+    display: block;
+    font-size: var(--font-size-nav);
+    color: var(--color-teal);
+    margin-bottom: 0.5rem;
+  }
+
+  .cardSeparator {
+    display: none;
+  }
+
+  .cardName {
+    display: block;
+    font-size: var(--font-size-card-title-desktop);
+  }
+
+  .cardDescription {
+    margin-top: 0.625rem;
+    font-size: var(--font-size-nav);
+  }
+}
